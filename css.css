@@ -1,0 +1,271 @@
+/* ============================================
+   RESET Y CONTENEDOR PRINCIPAL
+   ============================================ */
+.artfight-wrapper {
+    font-family: 'Times New Roman', serif;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    
+}
+
+/* ============================================
+   CORTINAS
+   ============================================ */
+.curtains-container {
+    position: relative;
+    min-height: 500px;
+}
+
+.curtain-left,
+.curtain-right {
+    position: absolute;
+    top: 105px;
+    height: 450px;
+    width: auto;
+    z-index: 1;
+    pointer-events: none;
+}
+.curtain-left {
+    left: -186px;
+}
+.curtain-right {
+    right: -184px;
+}
+
+/* ============================================
+   CONTENIDO PRINCIPAL
+   ============================================ */
+.main-content {
+    position: relative;
+    z-index: 0;
+    padding: 0 60px;
+}
+
+/* ============================================
+   BANNER
+   ============================================ */
+.banner {
+    background-image: url('https://f2.toyhou.se/file/f2-toyhou-se/images/121728785_QCdqkBP6IzTVPtS.png');
+    background-size: contain;
+    background-position: center;
+    height: 40px;
+    background-color: transparent;
+    margin-bottom: 10px;
+    width: 1461px;
+    position: relative;
+    top: 4px;
+    left: -242px;
+}
+
+/* ============================================
+   TÍTULO
+   ============================================ */
+.page-title {
+    font-variant: small-caps;
+    letter-spacing: 3px;
+    color: #000000;
+    text-align: center;
+    margin: 10px 0 5px 0;
+    font-size: 2.2rem;
+}
+.page-title .highlight {
+    color: #4FB3A3;
+}
+
+
+
+/* ============================================
+   TARGETING
+   ============================================ */
+.targeting-section {
+    margin-bottom: 29px;
+    margin-left: 214px;
+}
+.targeting-text {
+    margin: 5px 0;
+}
+.targeting-badge {
+    background-color: #4FB3A3;
+    color: #ffffff;
+    padding: 0 12px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+.targeting-text u {
+    margin-right: 6px;
+}
+.targeting-stamps img {
+    height: 30px;
+    margin-right: 5px;
+}
+.targeting-stamps img:last-child {
+    margin-right: 0;
+}
+
+/* ============================================
+   FEATURED CHARACTERS
+   ============================================ */
+.featured-title {
+    font-variant: small-caps;
+    letter-spacing: 2px;
+    color: #000000;
+    border-bottom: 2px solid #4FB3A3;
+    padding-bottom: 8px;
+    margin: 20px 0 15px 0;
+    position: absolute;
+    top: 242px;
+    left: 270px;
+}
+.featured-title i {
+    color: #000000;
+}
+
+.characters-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    position: absolute;
+    top: 331px;
+    left: 266px;
+}
+
+.character-item {
+    flex: 0 0 auto;
+    width: 110px;
+    text-align: center;
+}
+.character-item a {
+    text-decoration: none;
+    color: #4FB3A3;
+    display: block;
+}
+.character-item img {
+    width: 100%;
+    max-width: 135px;
+    border: 2px solid #4FB3A3;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+.character-item .char-name {
+    font-variant: small-caps;
+    font-weight: bold;
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   SELLOS (STAMPS) - CORREGIDO
+   ============================================ */
+.stamps-container {
+    text-align: center;
+    margin: 15px 0 5px 0;
+    position: absolute;
+    top: 601px;
+    left: 418px;
+}
+
+.stamps-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.stamps-row img {
+    height: 35px;
+    width: auto;
+}
+
+.stamps-overlay {
+    display: flex;
+    justify-content: center;
+    margin: -70px 0 0 0;
+    width: 100%;
+}
+
+.stamps-overlay img {
+    max-width: 518%;
+    height: auto;
+    display: block;
+    top: -22px;
+    position: absolute;
+    left: -551px;
+}
+
+/* ============================================
+   CRÉDITOS
+   ============================================ */
+.credits-wrapper {
+    margin-top: 525px;
+    padding-top: 10px;
+    border-top: 2px solid #4FB3A3;
+}
+
+.credits-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.credits-line {
+    flex: 1;
+    height: 2px;
+    background: #4FB3A3;
+    max-width: 200px;
+}
+
+.credits-text {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+}
+
+.credits-text a {
+    color: #4FB3A3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.credits-text a:hover {
+    text-decoration: underline;
+}
+
+.credits-text .collapse {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #888;
+    background: #f9f9f9;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border-left: 3px solid #4FB3A3;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .curtain-left,
+    .curtain-right {
+        display: none;
+    }
+    .main-content {
+        padding: 0 10px;
+    }
+    .character-item {
+        width: 80px;
+    }
+    .credits-line {
+        max-width: 60px;
+    }
+    .stamps-overlay {
+        margin-top: -40px;
+    }
+    .stamps-overlay img {
+        max-width: 80%;
+    }
+}
